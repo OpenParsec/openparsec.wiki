@@ -1,0 +1,30 @@
+==Introduction==
+This page will briefly explain how to build OpenParsec on the various platforms which it is available on.  
+
+==Prerequisits==
+Here is a list of what you will need to get started:
+
+* a copy of the [https://github.com/OpenParsec/openparsec-assets openparsec-assets] repository
+* a machine to build on (Windows, MacOS or Linux)
+* 32bit x86 compilers and libraries.
+** [http://www.libsdl.org/download-1.2.php libsdl 1.2]
+** [http://www.libsdl.org/projects/SDL_mixer/ libsdl_mixer 1.2] and it's pre-requisits\
+
+
+==Building OpenParsec==
+===Building on Windows===
+# Open up platforms/vs2012/Parsec.sln in Visual Stuido
+# Find "Parsec" in the "Solution Explorer" and right click on it.
+# Select "Build" and it should build.
+# You should find the binary in platforms/vs2012/Release/
+
+===Building on Linux===
+Building on Linux should be pretty simple.  Follow the "Simple" directions first.  If they do not work for some reason, try the "Not Simple" directions.
+====Simple Directions====
+# Go into platforms/premake/
+# Type one the following to build OpenParsec:
+## <code>make client</code> - makes the client
+## <code>make server</code> - makes the server
+## <code>make</code> - makes both client AND server
+# binaries are placed in parsec_root/{client,server} 
+
