@@ -18,6 +18,8 @@ Here is a list of what you will need to get started:
 # Select "Build" and it should build.
 # You should find the binary in platforms/vs2012/Release/
 
+'''NOTE:''' To debug with Visual Studio, make sure that the "Working Directory" under "Debugging" in the project settings is set to where your copy of openparsec-assets is.
+
 ===Building on Linux===
 Building on Linux should be pretty simple.  Follow the "Simple" directions first.  If they do not work for some reason, try the "Not Simple" directions.
 ====Simple Directions====
